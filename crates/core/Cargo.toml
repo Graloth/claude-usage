@@ -10,7 +10,7 @@ rust-version.workspace = true
 [dependencies]
 # Default features minus the larger/fatter tz data and inlining knobs. The system
 # zoneinfo is used on Unix, tz data is bundled on Windows (which has none).
-jiff = { version = "0.2.38", default-features = false, features = [
+jiff = { version = "1.1.1", default-features = false, features = [
     "std",
     "tz-system",
     "tzdb-bundle-platform",
